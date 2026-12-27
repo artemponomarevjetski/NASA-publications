@@ -74,6 +74,28 @@ The CV also places this record in its publications section with a 2013 date. It 
 **Radiation Research Society 55th Annual Meeting**, October 4–7, **2009**. Abstract, **JSC-18143**.  
 [NASA NTRS: 20090015900](https://ntrs.nasa.gov/citations/20090015900)
 
+## NASA posters on DNA break clustering
+
+The San Diego and Galveston meetings featured posters with the same title. NASA assigns a distinct record to each meeting. Dates below follow the meeting dates in the NASA Technical Reports Server (NTRS).
+
+### P10 · Predicting Cell Death and Mutation Frequency for a Wide Spectrum of LET by Assuming DNA Break Clustering Inside Repair Domains
+
+Plante I, **Ponomarev AL**, Viger L, Evain T, Pariset E, Blattnig SR, Costes SV.  
+**Annual Radiation Research Society Meeting**, San Diego, CA, November 3–6, 2019. Poster.  
+[NASA NTRS 20190033140](https://ntrs.nasa.gov/citations/20190033140)
+
+### P11 · Predicting Cell Death and Mutation Frequency for a Wide Spectrum of LET by Assuming DNA Break Clustering Inside Repair Domains
+
+Plante I, **Ponomarev AL**, Viger L, Evain T, Pariset E, Blattnig SR, Costes SV.  
+**NASA Human Research Program Investigators’ Workshop**, Galveston, TX, January 27–30, 2020. Poster.  
+[NASA NTRS 20200001315](https://ntrs.nasa.gov/citations/20200001315)
+
+### P12 · Predicting cell death and mutation frequency for a wide spectrum of LET and across cell lines from DNA break clustering inside repair domains
+
+Plante I, **Ponomarev A**, Viger L, Evain T, Pariset E, Blattnig SR, Costes SV.  
+**Radiation Research Annual Meeting**, virtual, October 18–21, 2020. Poster.  
+[NASA NTRS 20205007623](https://ntrs.nasa.gov/citations/20205007623)
+
 ## Additional presentation history recovered from the CV
 
 The following is a **CV-derived historical register**, not a set of independently verified journal citations. Repeated appearances of related work are grouped when useful. Exact dates, complete author lists, and conference identifiers should be checked against the original meeting program before formal citation. An entry here does not imply that its slides or full text are available in this repository.
@@ -205,4 +227,4 @@ The bookmarked [2020 bi-exponential-repair poster](https://ntrs.nasa.gov/citatio
 
 The same author-by-author check applies to every paper in a project bibliography: membership in a research team or appearance in a reference list does not by itself establish coauthorship.
 
-Register consolidated **November 17, 2026** from NASA records, the archived poster, and the author-supplied CV. Historical CV entries remain labeled until independently reconciled.
+Register consolidated **November 17, 2026** from NASA records, the archived poster, and the author-supplied CV. Historical CV entries remain labeled until independently reconciled. Added P10–P12 from NASA meeting records on **December 27, 2026**.

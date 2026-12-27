@@ -68,7 +68,7 @@ Each paper defines its own assumptions and validation scope. A software archive 
 
 ## CV, honors, and training
 
-The [public academic CV](cv/Artem_Ponomarev_Public_Research_CV.md) includes all 42 catalog entries and a separate section for conference contributions and other research records. It describes the 2018 NASA Johnson Space Center grant for hafnium shielding and links to the two papers with Ephraim Suhir, published in 2019 and 2026.
+The [public academic CV](cv/Artem_Ponomarev_Public_Research_CV.md) includes all 42 catalog entries and 21 meeting and archive records in a separate section, including [three NASA posters on DNA break clustering](PRESENTATIONS.md#nasa-posters-on-dna-break-clustering). It describes the 2018 NASA Johnson Space Center grant for hafnium shielding and links to the two papers with Ephraim Suhir, published in 2019 and 2026.
 
 The [honors and training register](HONORS_AND_TRAINING.md) separates awards and fellowships from leadership roles, courses, certificates, and research placements. It includes the NASA Innovation Charge Account grant, Wyle recognitions, Columbia fellowship distinctions, DataCamp course record, NASA Space Radiation Summer School, and Los Alamos doctoral research placement.
 

@@ -1,6 +1,6 @@
 # Artem L. Ponomarev, PhD
 
-**Academic curriculum vitae** · Applied physics and scientific computing · December 26, 2026
+**Academic curriculum vitae** · Applied physics and scientific computing · December 27, 2026
 
 [Publication catalog](../PUBLICATIONS.md) · [Conference register](../PRESENTATIONS.md) · [Honors and training](../HONORS_AND_TRAINING.md) · [ResearchGate](https://www.researchgate.net/profile/Artem-Ponomarev-3)
 
@@ -25,7 +25,7 @@ I investigated whether high-charge, high-energy ions could excite nuclear isomer
 | Period | Institution | Research |
 |---|---|---|
 | 2019, 2020 and 2025 | **ERS Reliability Engineering** | Pro bono research with Ephraim Suhir on radiation and reliability. March–August 2019, February–May 2020 and March 2025. |
-| 2014–2019 | **NASA Johnson Space Center through KBRwyle** | Senior Scientist and computational subgroup lead. Modeled heavy-ion tracks, chromosome damage and shielding. Organized the radiation research journal club. |
+| 2014–2019 | **NASA Johnson Space Center through KBRwyle** | Continued on site at JSC when the contractor changed from USRA to Wyle in 2014. Led the computational subgroup as a senior scientist. Modeled heavy-ion tracks, chromosome damage and shielding. Organized the radiation research journal club. |
 | 2004–2014 | **NASA Johnson Space Center through USRA** | Applied Physicist, Research Scientist and later Senior Scientist. Developed models of space radiation effects, microscopy tools and spacecraft shielding analyses. |
 | 2001–2004 | **Baylor College of Medicine** | Assistant Professor, Cellular Biology. Developed image segmentation and registration methods for brain mapping. |
 | 1999–2001 | **NASA Johnson Space Center through Baylor College of Medicine** | Postdoctoral researcher in radiation biophysics. Compared DNA fragmentation models with gel electrophoresis measurements. |
@@ -155,6 +155,9 @@ Our 2019 paper introduced a radiation-dose term into the Boltzmann–Arrhenius�
 
 NASA meeting abstracts, posters and presentations appear here separately from journal articles. The [full presentation register](../PRESENTATIONS.md) also includes earlier talks, seminars and workshops.
 
+- **2020** — Plante I, **Ponomarev A**, Viger L, Evain T, Pariset E, Blattnig SR, Costes SV. [Predicting cell death and mutation frequency for a wide spectrum of LET and across cell lines from DNA break clustering inside repair domains](https://ntrs.nasa.gov/citations/20205007623). *Radiation Research Annual Meeting*, virtual, Oct 18–21. Poster. NASA NTRS 20205007623.
+- **2020** — Plante I, **Ponomarev AL**, Viger L, Evain T, Pariset E, Blattnig SR, Costes SV. [Predicting Cell Death and Mutation Frequency for a Wide Spectrum of LET by Assuming DNA Break Clustering Inside Repair Domains](https://ntrs.nasa.gov/citations/20200001315). *NASA Human Research Program Investigators’ Workshop*, Galveston, TX, Jan 27–30. Poster. NASA NTRS 20200001315.
+- **2019** — Plante I, **Ponomarev AL**, Viger L, Evain T, Pariset E, Blattnig SR, Costes SV. [Predicting Cell Death and Mutation Frequency for a Wide Spectrum of LET by Assuming DNA Break Clustering Inside Repair Domains](https://ntrs.nasa.gov/citations/20190033140). *Annual Radiation Research Society Meeting*, San Diego, CA, Nov 3–6. Poster. NASA NTRS 20190033140.
 - **2019** — **Ponomarev AL**, Plante I, Patel ZS, Slaba T, Hada M. [Computer visualization of the experimental count of chromosomal aberrations](https://github.com/artemponomarevjetski/NASA-publications/blob/main/PosterHRP_IWS2019_ArtemPonomarev.pdf). NASA Human Research Program Investigators’ Workshop, Galveston, Poster.
 - **2019** — Plante I, **Ponomarev A**, Patel ZS, Slaba T, Hada M. [RITCARD: Radiation induced tracks, chromosome aberrations, repair, and damage](https://taskbook.nasaprs.com/tbp/tbpdf.cfm?id=12380). NASA Human Research Program Investigators’ Workshop, Galveston, NASA Task Book.
 - **2019** — Hada M, Rhone J, Beitman A, Plante I, **Ponomarev A**, Slaba T, Patel Z, Saganti P. [Computational model prediction and biological validation using simplified mixed field exposures for the development of a GCR reference field](https://taskbook.nasaprs.com/tbp/tbpdf.cfm?id=12380). NASA Human Research Program Investigators’ Workshop, Galveston, NASA Task Book.
