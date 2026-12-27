@@ -6,7 +6,7 @@ This catalog contains **33 journal-article records**, **3 proceedings papers/cha
 
 Scope: space radiation, stochastic modeling, chromosome aberrations, scientific computing, image analysis, neuroscience, polymer physics, plasma physics, and reliability engineering. Publication after an employment period does not imply continued employment at that institution.
 
-Bold author names identify Artem Ponomarev, not sole authorship. **CV-derived** entries retain author-supplied metadata where a publisher identifier or final detail remains unresolved. Missing identifiers are not invented. This is an expanded research catalog, not a certified exhaustive career total.
+Bold type identifies Artem Ponomarev in each byline. Where a field is incomplete, the entry indicates what remains to be verified. Counts reflect the works documented here.
 
 ## Journal articles
 
@@ -15,7 +15,7 @@ Bold author names identify Artem Ponomarev, not sole authorship. **CV-derived** 
 <a id="J01"></a>
 **J01 · Complex Software Systems: Two Non-Software Reliability Concerns**  
 Ephraim Suhir, Zoran Stamenkovic, **Artem Ponomarev**, Eugene Suhir.  
-*Open Access Journal of Physics and Science*. **2026;3(3)**. Research article. **Published**, with publisher-indexed date **September 30, 2026**.  
+*Open Access Journal of Physics and Science*. **2026;3(3):1–10**. Research article. **Published**, with publisher-indexed date **September 30, 2026**.  
 [DOI: 10.61440/OAJPS.2026.v3.52](https://doi.org/10.61440/OAJPS.2026.v3.52) · [Publisher](https://oaskpublishers.com/article/complex-software-systems-two-non-software-reliability-concerns) · [Publisher PDF](https://oaskpublishers.com/assets/article-pdf/complex-software-systems-two-non-software-reliability-concerns.pdf) · [Access guide](publications/2026-suhir-complex-software-reliability.md)
 
 The final publication venue is the journal above, not an earlier submission destination. Earlier under-review descriptions are historical, not the current status. The paper concerns hardware reliability and human-in-the-loop performance in complex software systems. The related working title is retained under M01 without counting a second published paper.
@@ -71,10 +71,10 @@ Plante I, **Ponomarev AL**, Cucinotta FA.
 [DOI: 10.1667/RR2659.1](https://doi.org/10.1667/RR2659.1) · [PubMed: 22490019](https://pubmed.ncbi.nlm.nih.gov/22490019/) · [Access guide](publications/J09.md)
 
 <a id="J10"></a>
-**J10 · 3D visualization of the stochastic patterns of the radial dose in nano-volumes by a Monte Carlo simulation of HZE ion track structure**  
+**J10 · 3D visualisation of the stochastic patterns of the radial dose in nano-volumes by a Monte Carlo simulation of HZE ion track structure**  
 Plante I, **Ponomarev AL**, Cucinotta FA.  
 *Radiation Protection Dosimetry*. **2011;143(2–4):156–161**.  
-**CV-derived:** persistent identifier remains to be reconciled. [Exact-title search instructions](publications/J10.md).
+[DOI 10.1093/rpd/ncq526](https://doi.org/10.1093/rpd/ncq526) · [Access guide](publications/J10.md)
 
 <a id="J11"></a>
 **J11 · A model of the effects of heavy ion radiation on human tissue**  
@@ -138,7 +138,7 @@ The journal issue is dated 2006; electronic publication is recorded in January 2
 **J20 · Novel image processing interface to relate DSB spatial distribution from experiments with phosphorylation foci to the state-of-the-art models of DNA breakage**  
 **Ponomarev AL**, Cucinotta FA.  
 *Radiation Measurements*. **2006;41(9–10):1075–1079**.  
-**CV-derived:** persistent identifier and final publisher title rendering remain to be reconciled. [Retrieval instructions](publications/J20.md).
+[DOI 10.1016/j.radmeas.2005.11.005](https://doi.org/10.1016/j.radmeas.2005.11.005) · [Access guide](publications/J20.md)
 
 <a id="J21"></a>
 **J21 · Chromatin loops are responsible for higher counts of small DNA fragments induced by high-LET radiation, while chromosomal domains do not affect the fragment sizes**  
@@ -175,10 +175,10 @@ DOI: `10.1667/0033-7587(2001)156[0594:EOTDFS]2.0.CO;2`. [PubMed: 11604078](https
 <a id="J26"></a>
 **J26 · Monte Carlo predictions of DNA fragment-size distributions for large sizes after HZE particle irradiation**  
 **Ponomarev AL**, Cucinotta FA, Sachs RK, Brenner DJ.  
-*Physica Medica*. **2001;17(Suppl 1)**.  
+*Physica Medica*. **2001;17(Suppl 1):153–156**.  
 [PubMed: 11771543](https://pubmed.ncbi.nlm.nih.gov/11771543/) · [Institutional full-text source](https://www.columbia.edu/~djb3/papers/pm1.pdf) · [Access guide](publications/J26.md)
 
-**Metadata discrepancy:** the CV gives pages 155–159, whereas the recovered PubMed record gives 153–156 and repeats Cucinotta in its author indexing. The four-name author list follows the CV; pagination is not asserted pending comparison with the original.
+The journal scan gives the four authors above and pages 153–156. PubMed repeats one contributor in the author index.
 
 <a id="J27"></a>
 **J27 · A polymer, random walk model for the size-distribution of large DNA fragments after high linear energy transfer radiation**  
@@ -220,7 +220,7 @@ Author order, title, and identifier reconciled against PubMed on November 17, 20
 **J32 · Radial mode coupling saturation of a flute mode**  
 **Ponomarev AL**, Sen AK.  
 *Plasma Physics and Controlled Fusion*. **1999;41:1517–1532**.  
-**CV-derived:** persistent article identifier remains to be checked. [Retrieval instructions](publications/J32.md).
+[DOI 10.1088/0741-3335/41/12/307](https://doi.org/10.1088/0741-3335/41/12/307) · [Access guide](publications/J32.md)
 
 <a id="J33"></a>
 **J33 · Damping and absorption of high-frequency waves in dusty plasmas**  
@@ -240,13 +240,13 @@ In *Computational Intelligence Methods for Bioinformatics and Biostatistics*, CI
 The CV gives the related conference wording “An Analysis of low-LET and high-LET Visual Patterns of Ionizing-Radiation-Induced Foci in a Human Cell Nucleus by a Stochastic Monte Carlo Model of DNA Damage.” Meeting year 2012 and proceedings year 2013 are not counted twice.
 
 **C02 · Improvement of Risk Assessment from Space Radiation Exposure for Future Space Exploration Missions**  
-Kim M-Y, **Ponomarev AL**, Nounu H, Hussein H, Cucinotta FA, Atwell W. **2007**.  
-37th International Conference on Environmental Systems; SAE Technical Paper **2007-01-3116**.  
-**CV-derived:** publisher author order and final identifier remain to be reconciled. [Retrieval instructions](publications/C02.md).
+Kim M-HY, **Ponomarev AL**, Nounu H, Hussein H, Cucinotta FA, Atwell W. **2007**.  
+37th International Conference on Environmental Systems. SAE Technical Paper **2007-01-3116**.  
+[DOI 10.4271/2007-01-3116](https://doi.org/10.4271/2007-01-3116) · [Access guide](publications/C02.md)
 
 **C03 · NASA Radiation Track Image GUI for Assessing Space Radiation Biological Effects**  
 **Ponomarev AL**, Nikjoo H, Cucinotta FA. **2005**. AIAA Space 2005, Long Beach, California.  
-**CV-derived:** paper number and DOI are not yet established here. This is a conference record, distinct as a document from the 2006 report. [Retrieval instructions](publications/C03.md).
+AIAA 2005-6600 · [DOI 10.2514/6.2005-6600](https://doi.org/10.2514/6.2005-6600) · [Access guide](publications/C03.md)
 
 ## NASA technical reports
 
@@ -254,15 +254,15 @@ NASA report identifiers are not patent numbers. Related reports and papers can d
 
 **R01 · The Use of Pro/ENGINEER CAD Software and Fishbowl Toolkit in Ray-tracing Analysis**  
 Nounu HN, Kim M-HY, **Ponomarev AL**, Cucinotta FA. **2009**. **NASA/TP-2009-214788**.  
-CV-derived report citation. [Retrieval instructions and related NASA record](publications/R01.md).
+[NASA NTRS 20090017821](https://ntrs.nasa.gov/citations/20090017821) · [Access guide](publications/R01.md)
 
-**R02 · NASA-developed ProE-based approaches to ray-tracing of spacecraft geometry to determine radiation doses and particles fluxes in habitable areas of spacecraft and in the human body**  
-**Ponomarev AL**, Hussein HF, Kim M-H, Atwell W, Cucinotta FA. **2007**. **NASA/TP-2007-214770**.  
-CV-derived title and author list; the report's own title page should control final wording and author order. [Retrieval instructions](publications/R02.md).
+**R02 · NASA-developed ProE-based tool for the ray-tracing of spacecraft geometry to determine radiation doses and particle fluxes in habitable areas of spacecraft and in the human body**  
+**Ponomarev AL**, Nounu HN, Hussein HF, Kim M-HY, Atwell W, Cucinotta FA. **2007**. **NASA/TP-2007-214770**.  
+[Report copy](https://doi.org/10.13140/RG.2.2.31414.50242) · [Access guide](publications/R02.md)
 
 **R03 · NASA Radiation Track Image GUI for Assessing Space Radiation Biological Effects**  
 **Ponomarev AL**, Cucinotta FA. **2006**. **NASA/TP-2006-213719**.  
-CV-derived report citation. [Retrieval instructions](publications/R03.md).
+[NASA NTRS 20060015717](https://ntrs.nasa.gov/citations/20060015717) · [Access guide](publications/R03.md)
 
 ## NASA Tech Briefs
 
@@ -306,7 +306,7 @@ The supplied manuscript and contributing-author confirmation establish a manuscr
 
 ## Counting, access, and maintenance
 
-- **33 journal-article records:** J01–J33; explicitly marked CV-derived entries still require metadata reconciliation.
+- **33 journal-article records** (J01–J33). J33 links to the earlier research report.
 - **3 proceedings papers/chapters:** C01–C03.
 - **3 NASA technical reports:** R01–R03.
 - **2 NASA Tech Briefs:** T01–T02.

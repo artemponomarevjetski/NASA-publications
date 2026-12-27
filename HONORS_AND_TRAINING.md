@@ -10,7 +10,7 @@ This page separates awards and fellowships from leadership appointments, profess
 
 | Year | Recognition | Context |
 |---|---|---|
-| 2018 | NASA Chief Technologist's Office Innovation Charge Account grant | Radiation-shielding research involving excitation of nuclear isomers by high-charge, high-energy particles. The CV associates this work with NASA new-technology item MSC-26528. This is a research grant/new-technology record, not a granted patent. |
+| 2018 | NASA Johnson Space Center, Chief Technologist’s Office · Innovation Charge Account grant | *A more efficient radiation shield based on the excitation of nuclear isomers by HZE particles*. I investigated hafnium shielding through design, radiation transport modeling and accelerator test planning. NASA new technology item **MSC-26528**. [Research summary](cv/Artem_Ponomarev_Public_Research_CV.md#nasa-jsc-grant-for-hafnium-radiation-shielding) |
 | 2016 | Wyle Excellence in Science Award | Scientific work during the NASA contractor engagement. |
 | 2016 | KBRwyle Health and Human Performance Contract Bravo Award | Peer recognition, as described in the CV. |
 | Date not recorded | NASA Tech Brief monetary award | Associated with new-technology item MSC-23853-1 and the radiation-modeling graphical interface. |

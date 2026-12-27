@@ -4,7 +4,7 @@
 
 ## Citation
 
-Ephraim Suhir, Zoran Stamenkovic, **Artem Ponomarev**, and Eugene Suhir. **Complex Software Systems: Two Non-Software Reliability Concerns.** *Open Access Journal of Physics and Science*. **2026;3(3)**. DOI: **10.61440/OAJPS.2026.v3.52**.
+Ephraim Suhir, Zoran Stamenkovic, **Artem Ponomarev**, and Eugene Suhir. **Complex Software Systems: Two Non-Software Reliability Concerns.** *Open Access Journal of Physics and Science*. **2026;3(3):1–10**. DOI: **10.61440/OAJPS.2026.v3.52**.
 
 **Status: published.** The publisher's issue index gives **September 30, 2026**. This is the final published journal name; earlier submission destinations should not be used as the publication venue.
 

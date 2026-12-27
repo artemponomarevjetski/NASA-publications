@@ -68,9 +68,9 @@ Each paper defines its own assumptions and validation scope. A software archive 
 
 ## CV, honors, and training
 
-The [public research CV](cv/Artem_Ponomarev_Public_Research_CV.md) is a readable Markdown edition based on the latest supplied long-form academic CV, with a linked publication appendix. Its employment-history coverage is stated explicitly; it is not the original PDF or a complete current industry résumé.
+The [public academic CV](cv/Artem_Ponomarev_Public_Research_CV.md) includes all 42 catalog entries and a separate section for conference contributions and other research records. It describes the 2018 NASA Johnson Space Center grant for hafnium shielding and links to the two papers with Ephraim Suhir, published in 2019 and 2026.
 
-The [honors and training register](HONORS_AND_TRAINING.md) separates awards and fellowships from leadership roles, courses, certificates, and research placements. It includes the recorded NASA innovation grant, Wyle recognitions, Columbia fellowship distinctions, DataCamp course record, NASA Space Radiation Summer School, and Los Alamos doctoral research placement.
+The [honors and training register](HONORS_AND_TRAINING.md) separates awards and fellowships from leadership roles, courses, certificates, and research placements. It includes the NASA Innovation Charge Account grant, Wyle recognitions, Columbia fellowship distinctions, DataCamp course record, NASA Space Radiation Summer School, and Los Alamos doctoral research placement.
 
 Private home addresses, identity/background-check details, and third-party reference contact information are excluded from the public text edition. No original transcript scan is claimed to be archived here.
 
@@ -86,7 +86,7 @@ NASARTI, RITCARD, RITRACKS, and GERM are related but distinct software/model nam
 
 The catalog combines author-provided publication artifacts and CV records with publisher, PubMed, NASA NTRS, NASA Task Book, and institutional bibliographic records. Research-profile pages are discovery aids; actual bylines determine coauthorship. [Related literature without Ponomarev coauthorship](RELATED_WORK.md) is deliberately kept outside the authored-publication total.
 
-Use the original publication's author list, year, and DOI or report number when citing research. A current correction to the 1999 cluster-process paper's author order and DOI appears in its [individual record](publications/J31.md). CV-derived fields still needing reconciliation remain identified in the catalog.
+Use the original publication's author list, year, and DOI or report number when citing research. A current correction to the 1999 cluster-process paper's author order and DOI appears in its [individual record](publications/J31.md). The catalog flags incomplete citations.
 
 This is a personal research portfolio, not an official NASA publication service. Existing documents retain their original notices. For a correction, provide the exact title, published author order, venue, year, document type, and a DOI or official source. Do not upload private editorial correspondence or internal-use notes as published research.
 
